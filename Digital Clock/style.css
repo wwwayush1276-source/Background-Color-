@@ -1,0 +1,19 @@
+body {
+  text-align: center;
+  margin-top: 500px;
+  font-size: 40px;
+  font-family: Arial, Helvetica, sans-serif;
+  color: whitesmoke;
+  background-color: black;
+}
+
+#Banner {
+  margin-bottom: 30px;
+}
+
+#clock {
+  display: inline-block;
+  background-color: orange;
+  height: 40px;
+  width: 250px;
+}
